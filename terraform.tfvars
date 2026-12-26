@@ -31,4 +31,4 @@ worker_node_taints = []
 
 # External DNS zone 
 dns_zone_name = "aks.rachaghariani.com"
-dns_zone_rg_name = "azure-aks-project-pds-rg"
+dns_zone_rg_name = "racha-ghariani-rg-dev"
