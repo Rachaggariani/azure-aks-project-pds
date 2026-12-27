@@ -30,5 +30,5 @@ worker_max_pods = 110
 worker_node_taints = []
 
 # External DNS zone 
-dns_zone_name = "aks.rachaghariani.com"
-dns_zone_rg_name = "racha-ghariani-rg-dev"
+dns_zone_name = "aks.mahaghariani.com"
+dns_zone_rg_name = "maha-ghariani-rg-dev"
